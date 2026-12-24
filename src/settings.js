@@ -18,6 +18,7 @@ export const DEFAULT_SETTINGS = {
   notifySystem: true,
   notifySound: true,
   notifyFlash: true,
+  notifyDiscord: false,
   region: null,
   detect: { ...DETECT_DEFAULTS },
 };
