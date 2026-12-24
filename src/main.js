@@ -37,7 +37,7 @@ const ui = {
 };
 
 const SCALAR_FIELDS = ['threshold', 'cooldownSeconds', 'sampleFps', 'stableFrames'];
-const TOGGLE_FIELDS = ['notifySystem', 'notifySound', 'notifyFlash'];
+const TOGGLE_FIELDS = ['notifySystem', 'notifySound', 'notifyFlash', 'notifyDiscord'];
 const DETECT_NUMBER_FIELDS = ['hueTolerance', 'minSaturation', 'minValue', 'minArea', 'maxArea', 'mergeThreshold'];
 const DETECT_TOGGLE_FIELDS = ['splitMergedBlobs'];
 
